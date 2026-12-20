@@ -1,0 +1,7 @@
+metric,value
+n_ra_devices,16
+n_ps_devices,13
+wkb_slope_per_A,0.8963
+effective_kappa_per_A,0.4482
+log_RA_fit_R2,0.9312
+max_Ps_exp,0.3350
