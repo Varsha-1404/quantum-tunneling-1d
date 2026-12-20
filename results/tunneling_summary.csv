@@ -1,0 +1,6 @@
+quantity,value
+final_norm,1.0000000000
+reflected_prob,0.800112
+transmitted_prob_wavepacket,0.199888
+exact_plane_wave_T_at_E0,0.316660
+max_transfer_matrix_error,3.77e-15
